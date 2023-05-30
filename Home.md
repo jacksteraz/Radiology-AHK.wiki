@@ -1,8 +1,10 @@
 Welcome to the Radiology-AHK wiki!
 
 # Why Use Auto Hotkey?
+AHK can help reduce the number of keystrokes and button clicks that it takes you to read a case. It could potentially reduce the risk of repetitive stress injuries, increase productivity, reduce burnout.
+
 Let’s start with an example of why one might want to use AHK.
-## Example
+### Example
 Like many, you might be using your hospital PACS, with Powerscribe 360 dictation software and a dictaphone microphone. So you decide to try using a headset for dictation, so you can free up one of your hands. You now no longer have a button to turn the microphone on and off. You can press F4 on your keyboard to toggle your microphone on and off. Or you can use your mouse and click on the dictate button. But F4 only works if your mouse is over the Powerscribe software box. Usually it is over the PACS box. With AHK you can create a script that allows you to push a programed button on your mouse or keypad. If the PS program is active, then it will just send F4. But if your PACS is the active window, the script will quickly activate the PS program, send F4, and then return to the PACS program.
 
 # Implementation Challenges
@@ -19,13 +21,11 @@ A lot of people have complained about difficulty turning on the onboard memory o
 
 # Tips
 ### Dummy Keys
-Another concept is that you will need to assign each button press to a key or combination of keys. In general, it is best if these key assignments are not the actual keyboard shortcuts of the programs you are using. They are in effect placeholders or “Dummy Keys”. This becomes important if you want take your mouse with you and use it on different PACS systems.
+Another concept is that you will need to assign each button press to a key or combination of keys. In general, it is best if these key assignments are not the actual keyboard shortcuts of the programs you are using. These key assignments are in effect placeholders or “Dummy Keys”. This becomes important if you want take your mouse with you and use it on different PACS systems. You are going to want to pick keys or key combinations that don’t have a function in the PACS or dictation software that you are using. Some suggested placeholder keys are: F13-24, Shift F1-Shift F12.
 
-You are going to want to pick keys or key combinations that don’t have a function in the PACS or dictation software that you are using. Some suggested placeholder keys are: F13-24, Shift F1-Shift F12.
-
-Example
+### Example
 Let's say you have one hospital that uses Fuji Synapse PACs and another that uses Intellerad. You want to program a button for CT bone windows. On Fuji the shortcut is 2, but on Intelerad the shortcut is F7. On your programmable mouse, you can program a button to send F13. AHK will be listening for F13. Your script on Fuji will send a 2, when it receives F13. The Intellerad script will send an F7 when it receives F13. So now matter which system you are working on, you will use the same button to get the Bone Windows.
 
 ### Naming of your script
-When running AHK locally, the script file should have the same name as the exe that you are running (AutoHotkeyU63.ahk).
+When running AHK **locally**, the script file should have the same name as the exe that you are running (AutoHotkeyU63.ahk).
 
