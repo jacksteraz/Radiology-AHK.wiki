@@ -3,6 +3,8 @@ Welcome to the Radiology-AHK wiki!
 # Why Use Auto Hotkey?
 AHK can help reduce the number of keystrokes and button clicks that it takes you to read a case. It could potentially reduce the risk of repetitive stress injuries, increase productivity, reduce burnout.
 
+Another reason to consider using AHK is that your practice might use several different PACS and dictation systems, each with its own set of keyboard shortcuts. With AHK, you can create scripts that will allow you to use the same button presses on every system that you use. 
+
 Let’s start with an example of why one might want to use AHK.
 ### Example
 Like many, you might be using your hospital PACS, with Powerscribe 360 dictation software and a dictaphone microphone. So you decide to try using a headset for dictation, so you can free up one of your hands. You now no longer have a button to turn the microphone on and off. You can press F4 on your keyboard to toggle your microphone on and off. Or you can use your mouse and click on the dictate button. But F4 only works if your mouse is over the Powerscribe software box. Usually it is over the PACS box. With AHK you can create a script that allows you to push a programed button on your mouse or keypad. If the PS program is active, then it will just send F4. But if your PACS is the active window, the script will quickly activate the PS program, send F4, and then return to the PACS program.
