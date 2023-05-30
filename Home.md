@@ -17,7 +17,7 @@ Out of security concern, hospitals are locking down their computer workstations,
 A related issue is that some of the gamepads and programmable mice need to have their proprietary software running on the workstation. Installing that software requires IT department admin privileges. The solution is to get devices that have **onboard memory**. That way you can program the mouse on a computer that you have admin rights and use the mouse on the PACS system without needing the proprietary software.
 
 ## Poor Documentation by Hardware Manufacturers
-A lot of people have complained about difficulty turning on the onboard memory on Logitech devices using the G Hub software. More to come on this issue.
+A lot of people have complained about difficulty turning on the onboard memory on Logitech devices using the [G Hub software](https://github.com/jacksteraz/Radiology-AHK/wiki/Issues-with-the-Logitech-G-Hub-software). 
 
 # Tips
 ### Dummy Keys
