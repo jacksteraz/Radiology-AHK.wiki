@@ -31,3 +31,10 @@ Let's say you have one hospital that uses Fuji Synapse PACs and another that use
 ### Naming of your script
 When running AHK **locally**, the script file should have the same name as the exe that you are running (AutoHotkeyU63.ahk).
 
+## References
+1. [Learning from Gamers: Integrating
+Alternative Input Devices and AutoHotkey Scripts to Simplify Repetitive Tasks and Improve Workflow, 2020 Radiographics](https://pubs.rsna.org/doi/pdf/10.1148/rg.2020190077)
+2. [Ditch the dictaphone and cut the cord John Zech Blog 2020](https://jrzech.medium.com/ditch-the-dictaphone-a0be611d87db)
+3. [Streamline Your Radiology Workflow with AutoHotKey Author: Daniel Hofstedt, DO](https://www.radshare.net/articles/6)
+
+
