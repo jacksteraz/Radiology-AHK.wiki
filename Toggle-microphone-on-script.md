@@ -1,6 +1,6 @@
 The goal of this script is to turn on the microphone. If the Powerscribe window is active, this is simply an F4 keypress. But, if your PACS window is active you would have to click on the Powerscribe window then press F4.
 
-The following code accomplishes this
+The following code accomplishes this (Xanager, 5/17/23, auntminnie.com general forum)
 
 ````
 ; Microphone Toggle
@@ -30,8 +30,9 @@ WinActivate ahk_id %id%
 return
 #IfWinExist
 ````
-Others have suggested using the ControlSend command as shown in the following example. The 10.RICHEDIT50W.app.0.3ce0bb8_r13_ad11 in the command below changes when Powerscribe is updated. 
-````; Next Field
+Others (Xanager 5/8/19) have suggested using the ControlSend command as shown in the following example. The version string, 10.RICHEDIT50W.app.0.3ce0bb8_r13_ad11 in the command below changes when Powerscribe is updated. You can use the Windows Spy applet to get the version string.
+````
+; Next Field
 #IfWinExist PowerScribe
 +F1::
 IfWinActive PowerScribe
@@ -43,4 +44,35 @@ else
 ControlSend,WindowsForms10.RICHEDIT50W.app.0.3ce0bb8_r13_ad11, {Tab}, PowerScribe
 }
 return
-#IfWinExist````
+#IfWinExist
+````
+
+Another auntminnie forum member (knightrider 2/11/19) suggested the following script for PS360
+````
+!d:: { 
+; turn mic on / off by pressing alt + d
+ 
+winactivate ahk_class WindowsForms10.Window.8.app.0.26ac0ad_r11_ad1 ;
+ 
+sleep 500
+ 
+send {f4} ; Send, {ALT DOWN}{TAB}{ALT UP}
+return
+}
+ 
+
+!s:: { 
+; send powerscribe to the next field by pressing alt + s
+ 
+winactivate ahk_class WindowsForms10.Window.8.app.0.26ac0ad_r11_ad1 send {tab} ;Send, {ALT DOWN}{TAB}{ALT UP}
+
+return
+}
+
+!a:: { 
+; move powerscribe to the previous field by pressing alt + a
+
+winactivate ahk_class WindowsForms10.Window.8.app.0.26ac0ad_r11_ad1Send, +{tab}; Send, {ALT DOWN}{TAB}{ALT UP}
+return
+}
+````
