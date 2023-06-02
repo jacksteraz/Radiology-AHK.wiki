@@ -1,3 +1,5 @@
+# AHK Scripts to control Powerscribe 360
+## Toggle Powerscribe Microphone with IfWinActive and WinActivate commands
 The goal of this script is to turn on the microphone. If the Powerscribe window is active, this is simply an F4 keypress. But, if your PACS window is active you would have to click on the Powerscribe window then press F4.
 
 The following code accomplishes this (Xanager, 5/17/23, auntminnie.com general forum)
@@ -30,6 +32,18 @@ WinActivate ahk_id %id%
 return
 #IfWinExist
 ````
+## WinActivate command with MouseClick to return to PACS
+Another example (T1 or T2, 5/4/22). Author note: "This short script basically focuses on PS360, sends a Tab, then clicks the mouse to get the attention back on pacs where I am scrolling. Since the PACS window changes with each study I had to use the mouse click trick."  
+```
+Nextfield()
+{
+WinActivate, PowerScribe 360   
+Send, {Tab}
+MouseClick, left
+}
+ 
+```
+## Using ControlSend command for "Next Field" in Powerscribe
 Others (Xanager 5/8/19) have suggested using the ControlSend command as shown in the following example. The version string, 10.RICHEDIT50W.app.0.3ce0bb8_r13_ad11 in the command below changes when Powerscribe is updated. You can use the Windows Spy applet to get the version string.
 ````
 ; Next Field
@@ -46,6 +60,13 @@ ControlSend,WindowsForms10.RICHEDIT50W.app.0.3ce0bb8_r13_ad11, {Tab}, PowerScrib
 return
 #IfWinExist
 ````
+## Another example using ControlSend
+Still another example for Next Field and previous field powerscribe commands (bald, 5/3/22)
+```
+F13::ControlSend, WindowsForms10.RICHEDIT50W.app.0.26ac0ad_r7_ad11, +{tab},ahk_exe Nuance.PowerScribe360.exe
+ 
+F14::ControlSend, WindowsForms10.RICHEDIT50W.app.0.26ac0ad_r7_ad11, {tab},ahk_exe Nuance.PowerScribe360.exe
+```
 
 Another auntminnie forum member (knightrider 2/11/19) suggested the following script for PS360
 ````
@@ -76,20 +97,3 @@ winactivate ahk_class WindowsForms10.Window.8.app.0.26ac0ad_r11_ad1Send, +{tab};
 return
 }
 ````
-Still another example for Next Field and previous field powerscribe commands (bald, 5/3/22)
-```
-F13::ControlSend, WindowsForms10.RICHEDIT50W.app.0.26ac0ad_r7_ad11, +{tab},ahk_exe Nuance.PowerScribe360.exe
- 
-F14::ControlSend, WindowsForms10.RICHEDIT50W.app.0.26ac0ad_r7_ad11, {tab},ahk_exe Nuance.PowerScribe360.exe
-```
-Another example (T1 or T2, 5/4/22)
-```
-Nextfield()
-{
-WinActivate, PowerScribe 360   
-Send, {Tab}
-MouseClick, left
-}
- 
-This short script basically focuses on PS360, sends a Tab, then clicks the mouse to get the attention back on pacs where I am scrolling. Since the PACS window changes with each study I had to use the mouse click trick. 
-```
