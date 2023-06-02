@@ -1,4 +1,5 @@
 # AHK Scripts to control Powerscribe 360
+The most requested mouse or keypad shortcuts for Powerscribe are Microphone Toggle, Next Field, and Previous Field. The keyboard shortcuts for these are F4, Tab, and Shift-Tab. So it should be easy to program a mouse key to send these keystrokes. The problem is that Powerscribe only responds to these keyboard commands when the Powerscribe browser window is active. Most of the time the PACS browser window is active and the powerscribe window is in the background. There are several ways to write a script that will activate the PS window, send the command, then activate the PACS window.
 ## Toggle Powerscribe Microphone with IfWinActive and WinActivate commands
 The goal of this script is to turn on the microphone. If the Powerscribe window is active, this is simply an F4 keypress. But, if your PACS window is active you would have to click on the Powerscribe window then press F4.
 
