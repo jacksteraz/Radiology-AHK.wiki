@@ -112,3 +112,26 @@ else
 ControlSend, %pscontrol%, {Tab}, Reporting
 Return
 ```
+## Use ControlSend without Windows Spy
+JohnThomasSign, 9/30/21 posted this function. "At my group, the Control ClassNN changes frequently (every 1-2 months). Figured I'd throw this workaround into the knowledge-base in case it helps anyone out in the future (and prevents them from having to go into WindowSpy to update the code every time). Basically, the first time you press the hotkey for next or previous field, it will cycle through all of the controls in Powerscribe until it finds one that matches the beginning portion of the report control (which does not change) and then stores that as the control for subsequent presses. May lag for a second or two the first time you do next/prev field, but after that it's pretty snappy."
+```
+global control
+ 
+XButton1::
+If !control
+   getControl()
+ControlSend, %control%, {Tab}, ahk_exe Nuance.PowerScribe360.exe
+return
+
+XButton2::
+If !control
+   getControl()
+ControlSend, %control%, {Shift down}{Tab}{Shift up}, ahk_exe Nuance.PowerScribe360.exe
+return
+ 
+getControl() {
+   WinGet, ListOutputVar, ControlList, ahk_exe Nuance.PowerScribe360.exe 
+   RegExMatch(ListOutputVar, "WindowsForms10.RICHEDIT50W.app.0.[\w\d_]+", control)
+}
+ 
+```
