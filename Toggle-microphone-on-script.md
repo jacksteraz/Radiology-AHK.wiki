@@ -82,3 +82,14 @@ F13::ControlSend, WindowsForms10.RICHEDIT50W.app.0.26ac0ad_r7_ad11, +{tab},ahk_e
  
 F14::ControlSend, WindowsForms10.RICHEDIT50W.app.0.26ac0ad_r7_ad11, {tab},ahk_exe Nuance.PowerScribe360.exe
 ```
+Another example (T1 or T2, 5/4/22)
+```
+Nextfield()
+{
+WinActivate, PowerScribe 360   
+Send, {Tab}
+MouseClick, left
+}
+ 
+This short script basically focuses on PS360, sends a Tab, then clicks the mouse to get the attention back on pacs where I am scrolling. Since the PACS window changes with each study I had to use the mouse click trick. 
+```
