@@ -97,3 +97,18 @@ winactivate ahk_class WindowsForms10.Window.8.app.0.26ac0ad_r11_ad1Send, +{tab};
 return
 }
 ````
+## Using variables to save the powerscribe version strings
+Nighthawker, 5/4/22 posted "ControlSend is a better solution because many PACS break scrolling, etc. when the window focus changes.
+ 
+In response to the above poster, I would figure out the control names at your various hospitals, put them in a variable in your AHK file and just comment in/out the relevant ones for your work environment that day. These are the two most common ones that come up for me." (The semicolon comments out/deactivates the code on that line)
+```
+pscontrol := "WindowsForms10.RICHEDIT50W.app.0.26ac0ad_r7_ad11"
+; pscontrol := "WindowsForms10.RICHEDIT50W.app.0.32f6d92_r7_ad11"
+ 
+Next:
+if WinActive("Reporting")
+Send {Tab}
+else
+ControlSend, %pscontrol%, {Tab}, Reporting
+Return
+```
