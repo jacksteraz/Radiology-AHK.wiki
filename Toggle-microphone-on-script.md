@@ -136,3 +136,10 @@ getControl() {
 }
  
 ```
+## ControlClick Command Example
+From JohnThomasSign, 3/15/20
+```
+ScrollLock::   
+ ControlClick, Speech, ahk_exe Nuance.PowerScribe360.exe,, left, 1, x20 y20   
+ return
+```
