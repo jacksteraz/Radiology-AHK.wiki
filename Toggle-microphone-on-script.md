@@ -137,7 +137,8 @@ getControl() {
  
 ```
 ## ControlClick Command Example
-From JohnThomasSign, 3/15/20
+From JohnThomasSign, 3/15/20. "
+This will only work if the PowerScribe window is NOT minimized (but does not have to be the active window). You also have to have that toolbar at the top of PowerScribe with the record, prev, next, etc. buttons. Note, that I use ScrollLock to toggle on/off (I assign ScrollLock to a mouse button), but any button can be used instead."
 ```
 ScrollLock::   
  ControlClick, Speech, ahk_exe Nuance.PowerScribe360.exe,, left, 1, x20 y20   
