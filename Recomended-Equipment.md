@@ -9,6 +9,7 @@
 ### Onboard Memory
 * Koolertron?
 * ELSRA?
+* Penclic N3
 ### No Onboard Memory
 * ShuttlePro
 * Razer Tartarus
