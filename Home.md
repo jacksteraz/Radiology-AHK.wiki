@@ -40,4 +40,3 @@ Alternative Input Devices and AutoHotkey Scripts to Simplify Repetitive Tasks an
 2. [Ditch the dictaphone and cut the cord John Zech Blog 2020](https://jrzech.medium.com/ditch-the-dictaphone-a0be611d87db)
 3. [Streamline Your Radiology Workflow with AutoHotKey Author: Daniel Hofstedt, DO](https://www.radshare.net/articles/6)
 
-
