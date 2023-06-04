@@ -144,3 +144,4 @@ ScrollLock::
  ControlClick, Speech, ahk_exe Nuance.PowerScribe360.exe,, left, 1, x20 y20   
  return
 ```
+Also see Xanager setup 5/30/2018: https://www.auntminnie.com/Forum/tm.aspx?m=540180&high=onboard+memory
