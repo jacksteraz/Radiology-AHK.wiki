@@ -45,7 +45,7 @@ MouseClick, left
  
 ```
 ## Using ControlSend command for "Next Field" in Powerscribe
-Others (Xanager 5/8/19) have suggested using the ControlSend command as shown in the following example. The version string, 10.RICHEDIT50W.app.0.3ce0bb8_r13_ad11 in the command below changes when Powerscribe is updated. You can use the Windows Spy applet to get the version string.
+Others (Xanager 5/8/19) have suggested using the ControlSend command as shown in the following example. The version string, 10.RICHEDIT50W.app.0.3ce0bb8_r13_ad11 in the command below changes when Powerscribe is updated. You can use the Windows Spy applet to get the version string. [Xanager and beprotis (8/3/19) mentioned that ControlSend has trouble sending the F keys.]
 ````
 ; Next Field
 #IfWinExist PowerScribe
