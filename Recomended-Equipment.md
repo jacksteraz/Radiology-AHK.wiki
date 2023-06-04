@@ -1,0 +1,14 @@
+# Mice
+### Onboard Memory
+* Logitech G502 Hero
+* Logitech G600
+* UtechSmart MMO Gaming Mouse
+### No Onboard Memory
+
+# Keypads
+### Onboard Memory
+* Koolertron?
+* ELSRA?
+### No Onboard Memory
+* ShuttlePro
+* Razer Tartarus
