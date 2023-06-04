@@ -12,10 +12,10 @@ Like many, you might be using your hospital PACS, with Powerscribe 360 dictation
 # Implementation Challenges
 
 ## Locked Down Hospital Computers
-### Full install vs. Run locally
+### Full install vs. Run locally: Use Portable version of AHK
 Out of security concern, hospitals are locking down their computer workstations, making it difficult to install any additional software, without admin privileges. Some hospitals won’t let you access an inserted USB memory stick. There is a workaround. AHK can be **run locally**, without a full installation. Basically, this involves downloading the zip file and unpacking it into a folder. This is sometimes called the **portable version**.
 
-### Proprietary Hardware Manufacturers software-On Board Memory
+### Proprietary Hardware Manufacturers software: Purchase Hardware with On Board Memory
 A related issue is that some of the gamepads and programmable mice need to have their proprietary software running on the workstation. Installing that software requires IT department admin privileges. The solution is to get devices that have **onboard memory**. That way you can program the mouse on a computer that you have admin rights and use the mouse on the PACS system without needing the proprietary software.
 
 ## Poor Documentation by Hardware Manufacturers
@@ -30,6 +30,9 @@ Let's say you have one hospital that uses Fuji Synapse PACs and another that use
 
 ### Naming of your script
 When running AHK **locally**, the script file should have the same name as the exe that you are running (AutoHotkeyU63.ahk).
+
+### AHK version
+The scripts in this wiki are for version 1 of the software. Version 2 has recently been released.
 
 ## References
 1. [Learning from Gamers: Integrating
