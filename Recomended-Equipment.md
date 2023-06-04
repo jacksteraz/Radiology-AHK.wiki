@@ -12,4 +12,4 @@
 ### No Onboard Memory
 * ShuttlePro
 * Razer Tartarus
-* Logitech G13?
+* Logitech G13? Discontinued
