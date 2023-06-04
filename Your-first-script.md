@@ -1,6 +1,4 @@
-A quick read of the version 1 AHK tutorial is recommended. 
-
-https://www.autohotkey.com/docs/v1/Tutorial.htm
+A quick read of the version 1 AHK tutorial is recommended at https://www.autohotkey.com/docs/v1/Tutorial.htm
 
 Notepad is suggested for beginners.
 
